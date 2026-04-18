@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    {
+      "id": "d994",
+      "task": "Скачать с steam гта 6",
+      "complete": true
+    },
+    {
+      "id": "236d",
+      "task": "fsdfsf",
+      "complete": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
